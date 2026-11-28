@@ -1,0 +1,15 @@
+:root{--indigo:#6366f1;--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb}
+body{background:#f9fafb;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.side{width:220px;min-height:100vh;background:#fff;border-right:1px solid var(--line);flex:none}
+.side .nav-link{color:var(--muted);border-radius:10px;padding:.55rem .75rem}
+.side .nav-link.active{background:linear-gradient(135deg,var(--indigo),#8b5cf6);color:#fff;font-weight:600}
+.badge-admin{background:#6d5df6;color:#fff;font-size:.7rem;border-radius:99px;padding:.15rem .5rem;margin-left:.3rem}
+.stat{border-radius:16px;padding:1rem;border:1px solid transparent}.stat small{display:block;color:var(--muted)}.stat b{font-size:1.8rem}
+.s-blue{background:#eff6ff;border-color:#dbeafe}.s-orange{background:#fff7ed;border-color:#ffedd5}
+.s-purple{background:#f5f3ff;border-color:#ede9fe}.s-pink{background:#fdf2f8;border-color:#fce7f3}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem}
+.badge-st{font-size:.75rem;font-weight:700;border-radius:99px;padding:.2rem .6rem}
+.st-active{background:#d1fae5;color:#047857}.st-achieved{background:#ede9fe;color:#6d28d9}.st-abandoned{background:#f3f4f6;color:#4b5563}
+.mini-bar{height:8px;width:110px;background:#eef0f3;border-radius:99px;overflow:hidden}.mini-bar>i{display:block;height:100%;background:var(--indigo)}
+:focus-visible{outline:3px solid #0ea5e9;outline-offset:2px}
+@media(max-width:768px){.side{display:none}}
