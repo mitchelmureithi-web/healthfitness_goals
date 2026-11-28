@@ -36,17 +36,19 @@ def setup_database():
         ("admin@healthfit.local",)
     ).fetchone()
 
-    if not admin:
-        db.execute("""
-            INSERT INTO users (name, email, password, role)
-            VALUES (?, ?, ?, ?)
-        """, (
-            "Administrator",
-            "admin@healthfit.local",
-            generate_password_hash("Admin123!"),
-            "admin"
-        ))
+        if not admin:
+        admin_password = os.environ.get("ADMIN_PASSWORD")
 
+        if admin_password:
+            db.execute("""
+                INSERT INTO users (name, email, password, role)
+                VALUES (?, ?, ?, ?)
+            """, (
+                "Administrator",
+                "admin@healthfit.local",
+                generate_password_hash(admin_password),
+                "admin"
+            ))
     db.commit()
     db.close()
 
