@@ -20,7 +20,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         } else {
             session_regenerate_id(true);
             $_SESSION['user_id'] = (int)$u['user_id'];
-            header('Location: ' . ($u['role'] === 'admin' ? '../admin/goals.php' : 'goals.php'));
+            header('Location: ' . ($u['role'] === 'admin'
+                ? '../../measurements_module/admin/measurements.php'
+                : '../../measurements_module/public/measurements.php'));
             exit;
         }
     }

@@ -1,0 +1,30 @@
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.metric {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: .75rem;
+  background: #fff;
+}
+
+.metric strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.metric.warning {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.history-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .5rem;
+  border-bottom: 1px solid #edf0f2;
+  padding: .55rem 0;
+}

@@ -40,7 +40,7 @@ $user = page_user();
   </main>
 
   <nav class="bottom-nav" aria-label="Main">
-    <a href="#"><span>⌂</span>Home</a><a href="#"><span>🏃</span>Activity</a><a href="#"><span>♡</span>Health</a>
+    <a href="#"><span>⌂</span>Home</a><a href="#"><span>🏃</span>Activity</a>    <a href="measurements.php"><span>♡</span>Health</a>
     <a href="#"><span>🏋</span>Plan</a><a href="goals.php" class="active"><span>◎</span>Goals</a>
   </nav>
 </div>

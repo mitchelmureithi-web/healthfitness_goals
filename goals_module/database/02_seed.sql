@@ -14,7 +14,8 @@ INSERT INTO users (full_name, email, password_hash, role, status) VALUES
  ('Grace W.',   'grace@mail.com',       '$2y$10$XDUDKq2lNQBSUOYD3EC0zezz3aKE3Z2WRebwOPvj9kbUZJbZyptk6', 'user',  'blocked');
 
 INSERT INTO measurement_types (name, unit) VALUES
- ('Weight','kg'), ('Height','cm'), ('Heart rate','bpm');
+ ('Weight','kg'), ('Height','cm'), ('Heart rate','bpm'),
+ ('Systolic blood pressure','mmHg'), ('Diastolic blood pressure','mmHg');
 
 INSERT INTO activity_types (name) VALUES
  ('Running'), ('Walking'), ('Cycling'), ('Swimming');
@@ -28,6 +29,14 @@ INSERT INTO measurements (user_id, type_id, value, measured_at) VALUES
  (2, 1, 72.00, '2026-11-02 08:00:00'),
  (3, 1, 60.00, '2026-09-10 08:00:00'),
  (3, 1, 62.00, '2026-11-01 08:00:00');
+
+INSERT INTO measurements (user_id, type_id, value, measured_at) VALUES
+ (2, 2, 168.00, '2026-11-02 08:00:00'),
+ (2, 3, 72.00, '2026-11-02 08:05:00'),
+ (2, 4, 118.00, '2026-11-02 08:10:00'),
+ (2, 5, 78.00, '2026-11-02 08:15:00'),
+ (3, 2, 175.00, '2026-11-01 08:00:00'),
+ (3, 3, 68.00, '2026-11-01 08:05:00');
 
 -- Amina's runs THIS week (Monday of the current week) = 6 + 5 + 6 = 17 km
 INSERT INTO activities (user_id, activity_type_id, distance_km, duration_min, calories, logged_at)
